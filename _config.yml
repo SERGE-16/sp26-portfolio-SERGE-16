@@ -13,7 +13,7 @@ title_separator          : "-"
 subtitle                 : # site tagline that appears below site title in masthead
 name                     : Elijah Feist
 description              : Elijah Feist - Projects and CV 
-baseurl                  : "/portfolio/" # Set this to your repo name 
+baseurl                  : "/sp26-portfolio-SERGE-16" # Must match the repo name (GitHub Pages path)
 
 # Theme and Style
 theme: jekyll-theme-minimal
